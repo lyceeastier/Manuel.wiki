@@ -7,8 +7,14 @@ Tâche à accomplir:
 * Ce connecter à une base de donnée.
 
 ***
+Problèmes rencontrés:
 
+Pour ce faire j'ai utilisé de Ajax afin de pouvoir lancer une page en PHP qui me permettra de me connecter à la base de donnée. Pour ce test, j'ai mis en place un button qui lorsque je clique, doit lancer une page PHP, mais un message d'erreur au niveau de la console apparaît:
 
+* XMLHttpRequest cannot load file:///C:/Users/hamma/Desktop/rao.html. Cross origin requests are only supported for protocol schemes: http, data, chrome, chrome-extension, https, chrome-extension-resource.
+That means that you are trying to run the file without a server i.e. file:///[...] and for security reasons you can't run AJAX requests like that.
+
+* You need to setup a server and run the page through that to send requests.
 
 ***
 [8h00:10h00]
