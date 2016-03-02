@@ -1,4 +1,17 @@
+Mercredi 02 Mars 2016
+***
+Réalisation d'un connexion entre une application WPF et une BDD mysql.
+Bout de programme que j'ai réalisé puis par la suite incorporé au programme WPF de Mohamed Bougrine.
 
+***
+
+Mardi 01 Mars 2016
+***
+Tâche à accomplir:
+* Ce connecter à une base de donnée.
+J'ai réaliser un script jquery qui utilise donc Ajax afin de demander des informations en "sous terrain".
+Ma page Index.html lance donc mon jquery.manu.js qui lui grâce à ajax lance ma page connect.php qui établit une connexion à la Bdd. Je récupère les données souhaité et je les affiches dans la console du navigateur web.
+***
 Mardi 26 Janvier 2016
 ***
 [14h00:18h00]
